@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-11-30 11:42:17 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** London experienced a notable warming trend with temperatures climbing from 4.1°C to 12.9°C alongside high relative humidity reaching up to 94%. While barometric pressure remained relatively stable, the damp conditions pose persistent dampness and chill hazards for overnight campers.
+* **Los Angeles,US:** Los Angeles tracked significant diurnal temperature volatility reaching up to 28°C paired with plummeting humidity down to 25%, followed by a sharp rise in humidity to 92%. These dry, fluctuating conditions elevate local wildfire risks and require vigilance regarding dehydration during outdoor activities.
+* **Sydney,AU:** Sydney recorded a sharp barometric pressure drop from 1024 hPa down to 1005 hPa accompanied by strong temperature swings and high humidity up to 91%. This rapid drop in pressure signals an approaching frontal system, increasing the risk of sudden squalls and hazardous coastal or wilderness weather.
+* **Tokyo,JP:** Tokyo underwent a dramatic barometric pressure plunge to 999 hPa mid-window before recovering to 1024 hPa, alongside spiking humidity levels over 90%. Such sharp pressure shifts indicate a potent low-pressure system passage, bringing potential high winds and rapid weather deterioration to exposed trails.
+* **Toronto,CA:** Toronto experienced a significant barometric trough dropping to 994 hPa coupled with sub-zero starting temperatures that warmed to positive double digits before cooling again. This volatile pressure drop combined with high humidity near saturation creates high risk for freezing rain, rapid snow melt, and treacherous trail conditions.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-11-30 01:57:12 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
