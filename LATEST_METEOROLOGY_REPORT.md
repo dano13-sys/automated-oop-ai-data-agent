@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-01 02:16:57 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** London experienced a moderate warming trend accompanied by consistently high humidity levels throughout the window. Outdoor enthusiasts should remain cautious of persistent damp conditions and low-visibility fog forming in low-lying areas.
+* **Los Angeles,US:** Los Angeles observed a sharp drop in barometric pressure paired with a dramatic surge in relative humidity toward the end of the period. Hikers should prepare for sudden coastal moisture influxes and potential slick trail conditions.
+* **Sydney,AU:** Sydney underwent significant pressure fluctuations alongside shifting thermal patterns and high humidity. Wilderness travelers should monitor for sudden localized wind gusts and rapid weather front transitions.
+* **Tokyo,JP:** Tokyo recorded a notable mid-period drop in barometric pressure coupled with high humidity before stabilizing into clearer, drier air. Outdoor visitors should stay alert to quick atmospheric shifts that typically precede dynamic coastal weather changes.
+* **Toronto,CA:** Toronto tracked a profound barometric pressure drop mid-window followed by rising temperatures and high moisture before returning to higher pressure and cooler air. These volatile pressure shifts create a high hazard for rapid weather deterioration, including unexpected precipitation and freezing risks.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-11-30 11:42:17 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
