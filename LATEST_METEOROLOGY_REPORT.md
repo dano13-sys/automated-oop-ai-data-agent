@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-03 18:26:38 UTC
+*Engine: `gemini-3.5-flash`*
+
+* **London,GB:** With temperatures rising from 5.8°C to 10.5°C alongside high barometric pressure reaching 1034 hPa and 95% humidity, expect dense fog, persistent drizzle, and slick outdoor surfaces. Outdoor enthusiasts should exercise caution due to reduced visibility and damp, chilly conditions.
+* **Los Angeles,US:** Temperatures moderated slightly from 20.0°C to 17.4°C while relative humidity rose from 54% to 75% following a recent low-pressure system. Outdoor hazards include damp trails and reduced surface traction, requiring appropriate footwear and gear.
+* **Sydney,AU:** Warm conditions persist near 25.5°C while relative humidity dropped from 73% to 55% under stable pressure. Drier, warm air increases the risk of heat fatigue and dehydration, so hikers should carry extra hydration and sun protection.
+* **Tokyo,JP:** Barometric pressure climbed from 1000 hPa to 1013 hPa while humidity fell from 93% to 50%, transitioning the region to drier weather. Mild 13.8°C temperatures paired with falling humidity can enhance wind-chill effects during exposure in elevated areas.
+* **Toronto,CA:** A dramatic warming trend shifted temperatures from 3.5°C to 13.9°C while pressure surged from 996 hPa to 1015 hPa. Rapid thawing poses hazards including muddy trail conditions, sudden ice melt, and elevated stream flows.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-02 16:13:29 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
