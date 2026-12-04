@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-04 19:10:14 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** London experiences stable, high-pressure conditions with high humidity and minimal temperature fluctuation, creating low outdoor safety risks overall. Watch for morning dampness and reduced visibility in persistent mist.
+* **Los Angeles,US:** Los Angeles shows notable pressure drops and fluctuating humidity pointing toward localized coastal instability. Exercise caution for rapid shifts in air quality and coastal winds.
+* **Sydney,AU:** Sydney registers fluctuating temperatures and moderate pressure variations, signaling passing coastal fronts. Outdoor enthusiasts should prepare for sudden shifts between warm sunshine and high humidity.
+* **Tokyo,JP:** Tokyo exhibits notable barometric pressure drops paired with rising humidity, indicating approaching unsettled weather systems. Monitor for sudden atmospheric shifts that could impact mountain or coastal excursions.
+* **Toronto,CA:** Toronto features a sharp temperature drop from mid-window highs down to chilly conditions alongside rising barometric pressure. Prepare for rapid cooling trends and potential frost or slick surfaces during early morning activities.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-04 09:45:29 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
