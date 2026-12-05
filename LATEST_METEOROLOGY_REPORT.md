@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-05 01:51:53 UTC
+*Engine: `gemini-3.5-flash`*
+
+* **London,GB:** A strong barometric pressure increase coupled with near-saturated relative humidity levels above 94% indicates dense, lingering fog and wet cold. Outdoor enthusiasts should prepare for persistent low visibility and damp, chilling conditions.
+* **Los Angeles,US:** A sharp decline in relative humidity down to 41% following a low-pressure trough increases fire risk and sudden wind shifts. Outdoor users should be cautious of increased dry-wind fire hazards and rapid evening temperature drops.
+* **Sydney,AU:** A significant warming trend reaching 28.7°C accompanied by fluctuating pressure levels elevates heat-related risks. Hikers should guard against heat exhaustion and carry adequate hydration.
+* **Tokyo,JP:** Falling barometric pressure combined with increasing humidity levels signals unsettled weather and potential precipitation. Trail users should prepare for slick paths and damp wind-chill risks.
+* **Toronto,CA:** Volatile temperature swings ranging from 3.9°C to 13.9°C combined with near-saturation humidity create severe hypothermia hazards. Adventurers should carry waterproof, insulated layers to survive rapid weather changes.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-04 19:10:14 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
