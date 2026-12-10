@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-10 19:47:31 UTC
+*Engine: `gemini-3.5-flash`*
+
+* **London,GB:** A steep barometric pressure drop from 1035 hPa down to 1012 hPa alongside persistently high humidity near 80% indicates an approaching low-pressure storm front. Outdoor enthusiasts should prepare for incoming rain, wind, and rapidly deteriorating visibility.
+* **Los Angeles,US:** Temperatures climbed from 14.7°C to 24.5°C as relative humidity plunged to 23% under rising barometric pressure. Warm, high-pressure conditions and extreme dryness elevate dehydration risks and heighten wildfire hazards.
+* **Sydney,AU:** Substantial volatility saw temperatures swing from early highs near 29°C down to 17.9°C while humidity increased to 78%. Rapid thermal shifts and low pressure troughs increase the risk of sudden rain showers and chilling wind exposure.
+* **Tokyo,JP:** Temperatures dropped significantly from 14.0°C to 7.0°C while humidity soared to near-saturation at 92%. Cold, damp conditions following a low-pressure trough present high risks of chill, wet trails, and hypothermia.
+* **Toronto,CA:** Pressure drops to 997 hPa and temperature dips below freezing (-0.1°C) preceded a rebound to 8.3°C with humidity remaining around 69%. Frequent freeze-thaw cycles create severe hazards from black ice and unpredictable surface conditions.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-10 04:13:11 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
