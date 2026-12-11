@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-11 10:19:48 UTC
+*Engine: `gemini-3.5-flash`*
+
+* **London,GB:** A significant barometric drop from 1041 hPa to 1019 hPa paired with falling temperatures to 6.0°C and 80% humidity indicates unsettled, damp conditions. Outdoor enthusiasts should gear up for cold, high-humidity exposure and sudden rain showers.
+* **Los Angeles,US:** Despite a brief warming spike to 24.5°C and low humidity around 23%, conditions have stabilized near 15.0°C with 1015 hPa pressure. Sharp temperature swings and low humidity episodes heighten dehydration risks, requiring careful fluid management on trails.
+* **Sydney,AU:** Volatile temperature swings between 17.5°C and 30.6°C accompanied by pressure dips down to 1005 hPa signal erratic frontal activity. Outdoor travelers must prepare for sudden weather shifts, strong wind changes, and rising 72% humidity levels.
+* **Tokyo,JP:** Sustained high humidity above 80% combined with fluctuating pressure up to 1021 hPa and cooler averages around 12.3°C creates persistent damp cold. Hypothermia risks are elevated due to wet chill, making moisture-wicking layers essential.
+* **Toronto,CA:** Temperature fluctuations straddling the freezing mark (-0.1°C to 8.8°C) combined with a pressure drop to 1005 hPa present hazards of icy surfaces and destabilizing weather. Watch for freeze-thaw cycles on trails and maintain proper traction gear.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-10 19:47:31 UTC
 *Engine: `gemini-3.5-flash`*
 
