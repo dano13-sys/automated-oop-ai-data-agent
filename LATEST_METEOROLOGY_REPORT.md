@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-16 18:00:01 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** London experienced a notable warming trend with temperatures rising from 6.0°C to 9.8°C alongside a drop in barometric pressure to 1009.0 hPa and high humidity at 92%. These shifting atmospheric conditions indicate an approaching frontal system, increasing the risk of sudden rain and damp, chilly outdoor conditions.
+* **Los Angeles,US:** Los Angeles saw mild temperature fluctuations ranging from 15.0°C up to 19.0°C, paired with low relative humidity dropping to a dry 37%. The stable barometric pressure near 1019.0 hPa suggests clear skies, but the dry air elevates wildfire risks and requires adequate hydration for outdoor activities.
+* **Sydney,AU:** Sydney recorded stable warm conditions with temperatures moving slightly from 23.2°C to 22.3°C and high humidity peaking at 87%. The steady barometric pressure around 1016.0 hPa points to persistent coastal moisture, increasing the likelihood of sudden afternoon humidity spikes and localized coastal fog.
+* **Tokyo,JP:** Tokyo underwent a noticeable cooling trend, with temperatures dropping from 12.3°C down to 8.3°C alongside steady high pressure near 1024.0 hPa and moderate humidity at 74%. This sustained cool-down warrants proper layering for outdoor exposure to prevent cold-stress injuries.
+* **Toronto,CA:** Toronto experienced a significant winter cooling trend as temperatures fell from 2.8°C to 1.4°C, accompanied by fluctuating barometric pressure and moderate humidity at 65%. The dropping temperatures increase the hazard of icy terrain and rapid-onset hypothermia for unprepared wilderness travelers.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-16 06:36:20 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
