@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-17 00:12:24 UTC
+*Engine: `gemini-3.8-flash`*
+
+* **London,GB:** A noticeable pressure drop from 1022 hPa to 1011 hPa paired with near-saturation humidity creates a high risk of cold rain and reduced visibility. Outdoor travelers should prepare for persistent dampness and potential hypothermia in low single-digit temperatures.
+* **Los Angeles,US:** Temperatures have climbed by over 8°C under rising barometric pressure, creating unseasonable warmth and lower afternoon humidity levels. Wilderness users should monitor for increased dehydration risks and practice sun protection during prolonged exposure.
+* **Sydney,AU:** Conditions remain stably warm and moderately humid across the observation window with steady barometric pressure. Heat stress and rapid fatigue are the primary hazards, requiring adequate hydration and shade management during peak afternoon hours.
+* **Tokyo,JP:** A sharp temperature drop from 14.5°C down to 6.2°C combined with elevated humidity of 91% marks a shift toward cold, damp conditions. This environment accelerates body heat loss, posing heightened hypothermia risks that necessitate waterproof, insulated layering.
+* **Toronto,CA:** Following a mid-window pressure drop, temperatures have settled near freezing at 0.2°C alongside lingering surface moisture. Expect severe freeze-thaw cycles and black ice formation along trails and roadways, requiring enhanced traction footwear.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-16 18:00:01 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
