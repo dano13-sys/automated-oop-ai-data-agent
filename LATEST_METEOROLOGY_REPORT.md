@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-21 02:12:46 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Barometric pressure plummeted significantly from 1015.0 hPa down to 1008.0 hPa alongside persistent high humidity near 90%, signaling incoming stormy, wet weather. Outdoor travelers should prepare for persistent dampness and potential heavy rain gusts.
+* **Los Angeles,US:** Barometric pressure remained stable around 1017 to 1012 hPa while relative humidity spiked up to 80% in the final reading, indicating a shift toward heavier coastal moisture and localized fog. Hikers should watch for rapidly lowering visibility in coastal zones.
+* **Sydney,AU:** Temperatures experienced volatile swings while barometric pressure held steady near 1019 hPa and humidity hovered around 50% to 90%. Wilderness enthusiasts should stay alert for sudden microclimate shifts and rapid heat accumulation.
+* **Tokyo,JP:** Temperatures dropped sharply from milder mid-period values down to 2.4°C with high humidity lingering near 94% and stable high pressure at 1023 hPa. This trajectory presents a strong risk of frost, icy trails, and damp cold exposure for overnight campers.
+* **Toronto,CA:** Temperatures transitioned from near-freezing conditions up to 3.4°C while barometric pressure dipped slightly to 1006.0 hPa under high humidity. These conditions heighten the hazard of mixed sleet, melting snowpacks, and slick, treacherous trail conditions.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-20 22:28:08 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
