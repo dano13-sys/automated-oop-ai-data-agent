@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-22 01:30:26 UTC
+*Engine: `gemini-3.8-flash`*
+
+* **London,GB:** Barometric pressure has dropped significantly from 1011 hPa to 999 hPa alongside persistent high humidity, signaling sustained cyclonic instability and precipitation. Outdoor travelers face heightened hypothermia risks from prolonged dampness and chilling winds, requiring full waterproof gear and thermal insulation.
+* **Los Angeles,US:** A net pressure decrease from 1019 hPa to 1011 hPa and moderate cooling from 16.2°C to 14.5°C follow sharp diurnal temperature swings. Low daytime humidity levels increase dehydration risks, while nighttime cooling demands layered clothing for backcountry safety.
+* **Sydney,AU:** Conditions have warmed from 26.5°C to 30.0°C at 1015 hPa following significant multi-day fluctuations between damp, cool troughs and rapid heat spikes. Heat stress and rapid moisture loss represent the primary wilderness hazards, necessitating proactive hydration and shade management.
+* **Tokyo,JP:** A notable barometric rise from 1021 hPa to a dense 1030 hPa stabilizes recent sub-freezing dips, yet temperatures remain cold at 5.9°C with 75% humidity. Residual moisture from near-freezing wet conditions creates hazardous ground ice, making traction cleats and cold-weather wind protection critical.
+* **Toronto,CA:** A persistent freeze-thaw cycle hovering between -4.8°C and 5.3°C ends near 1.1°C with stable pressure at 1017 hPa and elevated humidity. Repeated melting and refreezing creates severe trail icing and hypothermia hazards from wet-to-cold transitions, requiring crampons and moisture-wicking layers.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-21 19:03:23 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
