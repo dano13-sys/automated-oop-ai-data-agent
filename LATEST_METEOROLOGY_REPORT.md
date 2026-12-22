@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-22 22:02:12 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Barometric pressure dropped significantly over the 5-day period while maintaining high relative humidity, signaling persistent damp and stormy conditions. Hikers should prepare for wet trails and rapidly changing weather systems.
+* **Los Angeles,US:** Temperatures experienced moderate fluctuations with relatively stable high pressure and low humidity levels. Outdoor enthusiasts should remain cautious of dry brush fire hazards during peak afternoon warmth.
+* **Sydney,AU:** Temperatures fluctuated wildly with notable heat spikes and falling pressure trends towards the end of the window. Outdoor adventurers face heat stress risks and should stay hydrated during intense sun exposure.
+* **Tokyo,JP:** Barometric pressure steadily rose as temperatures trended downward into cold winter conditions with high humidity. Backcountry travelers should guard against hypothermia and frostbite risks, particularly during overnight drops.
+* **Toronto,CA:** Temperatures hovered near freezing with shifting pressure systems, creating freeze-thaw cycles and slippery trail conditions. Outdoor safety hazards include icy paths and sudden winter weather transitions.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-22 16:52:18 UTC
 *Engine: `FALLBACK_ADVISORY`*
 
