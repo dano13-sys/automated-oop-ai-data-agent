@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-23 10:12:48 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Stable mild conditions with high humidity persist, presenting minimal temperature volatility but ongoing dampness hazards. Barometric pressure has risen steadily toward the end of the window, indicating settled atmospheric conditions.
+* **Los Angeles,US:** Temperatures show a notable cooling trend from mid-period highs down to cooler levels accompanied by rising barometric pressure. Humidity remains moderate, offering generally favorable but brisk outdoor conditions.
+* **Sydney,AU:** Significant warming trends combined with a sharp drop in barometric pressure highlight incoming unstable heat and potential storm development. High heat paired with fluctuating humidity demands strict hydration protocols for outdoor travelers.
+* **Tokyo,JP:** Temperatures have recovered slightly from sub-freezing mid-period lows under high barometric pressure. Persistent high humidity combined with cold air increases the risk of frost and slick surface conditions.
+* **Toronto,CA:** A recovery from sub-zero temperatures toward mild positive values is observed alongside steady barometric pressure. Freezing moisture early in the window transitions to damp conditions, requiring caution regarding icy patches.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-23 02:27:18 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
