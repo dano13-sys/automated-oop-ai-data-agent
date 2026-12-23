@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-23 23:02:18 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Barometric pressure rose significantly from 995 hPa to 1020 hPa while temperatures climbed to 11.9°C, maintaining high humidity. Expect stable, mild conditions with persistent dampness favorable for fog formation.
+* **Los Angeles,US:** Barometric pressure held relatively stable around 1017 to 1024 hPa alongside low humidity down to 25%. Dry conditions and fluctuating temperatures pose mild dehydration and fire-weather watch concerns.
+* **Sydney,AU:** Barometric pressure dropped sharply to 1006 hPa as temperatures spiked to 22.2°C with moderate humidity. Approaching low-pressure systems signal a transition to gusty, unsettled conditions.
+* **Tokyo,JP:** Barometric pressure fell to 1017 hPa while temperatures moderated near 7.1°C under high humidity of 93%. Falling pressure trends indicate incoming precipitation and slick trail hazards.
+* **Toronto,CA:** Barometric pressure decreased to 1007 hPa accompanied by rising temperatures up to 8.4°C and high humidity at 93%. Rapid warming over frozen ground increases snowmelt runoff and localized slip hazards.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-23 17:24:18 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
