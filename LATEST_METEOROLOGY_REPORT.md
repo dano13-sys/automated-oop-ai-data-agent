@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-25 06:15:20 UTC
+*Engine: `gemini-3.8-flash`*
+
+* **London,GB:** A massive 42 hPa barometric rise from an initial 981.0 hPa storm system indicates stabilizing high pressure, though temperatures have warmed to 12.3°C with persistent 90% humidity. Outdoor travelers should prepare for dense fog, low visibility, and lingering waterlogged, slippery trail conditions.
+* **Los Angeles,US:** Barometric pressure rose to 1022.0 hPa as temperatures plummeted from an initial 20.2°C to 11.4°C, following sharp daytime humidity drops down to 20%. Wilderness travelers face increased overnight hypothermia risks alongside rapid dehydration from arid, unseasonably cold offshore air masses.
+* **Sydney,AU:** Following an intense mid-period heat peak of 33.3°C, conditions have chilled to 17.2°C with barometric pressure falling from an initial 1024.0 hPa to 1011.0 hPa and humidity climbing to 87%. The resulting cold frontal boundary creates volatile squall risks, wet footing, and rapid-onset chilling for exposed hikers.
+* **Tokyo,JP:** A steep 18 hPa pressure drop down to 1004.0 hPa paired with 93% relative humidity signals an encroaching deep low-pressure system over near-freezing 6.8°C surface air. Expect severe storm hazards, including torrential cold rain or freezing precipitation, bringing high risks of hypothermia in backcountry terrain.
+* **Toronto,CA:** After a dramatic mid-window surge to 13.2°C and 995.0 hPa, temperatures rapidly plunged back below freezing to -1.5°C under recovering 1004.0 hPa pressure. The flash-freezing of moisture on trails and roadways poses extreme slip-and-fall hazards, severe black ice, and acute cold exposure.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-24 23:29:55 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
