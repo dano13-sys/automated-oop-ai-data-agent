@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-25 19:53:30 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Mild conditions persist with temperatures rising slightly into the 12°C range alongside stable, high barometric pressure. Outdoor enthusiasts face minimal meteorological hazards, though consistently high relative humidity keeps surfaces damp.
+* **Los Angeles,US:** Temperatures fluctuate moderately with dry air mass dominance and low relative humidity dropping to 20% at times. Elevated wildfire awareness remains prudent given the dry conditions despite stable high pressure.
+* **Sydney,AU:** Significant temperature swings and a sharp drop in barometric pressure down to 1002 hPa signal volatile stormy periods. High humidity approaching 94% combined with shifting thermal conditions poses severe discomfort and storm hazards.
+* **Tokyo,JP:** A dramatic drop in barometric pressure down to 997 hPa combined with high humidity indicates an approaching frontal system. Rapid weather deterioration requires caution for coastal or mountain expeditions.
+* **Toronto,CA:** A sharp cold front has dropped temperatures below freezing alongside rising pressure and decreasing humidity. Rapid freezing conditions create severe slip hazards from flash-frozen moisture on trails.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-25 13:55:11 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
