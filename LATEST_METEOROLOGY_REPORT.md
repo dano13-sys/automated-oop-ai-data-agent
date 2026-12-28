@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-28 19:14:40 UTC
+*Engine: `gemini-3.5-flash`*
+
+* **London,GB:** Over the 5-day window, temperatures slightly rose from 6.5°C to 8.6°C alongside rising pressure up to 1023 hPa and slightly reduced humidity around 75%. Stable high pressure minimizes severe storm risks, though high ambient humidity requires damp-weather thermal gear to prevent chill.
+* **Los Angeles,US:** Temperatures increased from 11.7°C to 19.5°C while barometric pressure fell to 1016 hPa and relative humidity remained low around 28%. The persistent warm, dry environment coupled with dropping pressure presents elevated wildfire risks and acute dehydration hazards for outdoor adventurers.
+* **Sydney,AU:** Conditions shifted from an initial heat peak of 33.3°C to 21.5°C, accompanied by a strong barometric rise from 1003 hPa to 1015 hPa and a dramatic humidity surge to 93%. Significant thermal volatility and high moisture levels pose risks of heat exhaustion during warm spikes and damp hypothermia during sudden cool-downs.
+* **Tokyo,JP:** Temperatures cooled from 8.1°C to 4.8°C following a major pressure drop to 997 hPa mid-period before stabilizing at 1016 hPa. Near-freezing thermal lows coupled with residual surface dampness pose hypothermia and icy trail hazards for outdoor travel.
+* **Toronto,CA:** After experiencing a sharp low-pressure front at 995 hPa and sub-zero freezes down to -1.7°C, conditions settled at 4.2°C with high barometric pressure of 1020 hPa and 71% humidity. Frequent freeze-thaw transitions present severe trail icing hazards and require layered cold-weather equipment.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-28 08:15:25 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
