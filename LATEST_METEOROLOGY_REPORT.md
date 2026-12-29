@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-29 18:53:30 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** London exhibits stable high-pressure conditions transitioning into a slight drop in barometric pressure and moderate temperatures near 11°C, presenting minimal immediate wilderness hazards. Outdoor enthusiasts should remain alert for damp, overcast conditions keeping humidity elevated around 85%.
+* **Los Angeles,US:** A notable barometric pressure drop down to 1010 hPa alongside surging humidity up to 81% indicates an approaching Pacific storm system. Backcountry travelers should prepare for rapid weather deterioration and potential coastal precipitation.
+* **Sydney,AU:** Barometric pressure is falling sharply to 1003 hPa accompanied by high temperatures over 24°C and elevated humidity, signaling the approach of a severe summer storm front. Extreme heat stress and sudden high winds present primary safety hazards for hikers.
+* **Tokyo,JP:** Barometric pressure remains steady and high near 1020 hPa with seasonal cool temperatures around 5°C, ensuring stable winter conditions. Outdoor explorers face standard cold-weather exposures without acute atmospheric threats.
+* **Toronto,CA:** Pressure readings have leveled out near 1013 hPa following earlier winter volatility, with temperatures hovering around 5.5°C and moderate humidity. Trail users should exercise caution regarding wet, potentially icy surfaces from previous freeze-thaw cycles.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-29 11:10:21 UTC
 *Engine: `FALLBACK_ADVISORY`*
 
