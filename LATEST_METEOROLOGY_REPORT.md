@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-30 22:10:54 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Barometric pressure has dropped significantly to 994.0 hPa accompanied by steady temperatures around 6.1°C and high humidity, signaling an approaching low-pressure storm system. Outdoor enthusiasts should prepare for persistent wet conditions and potential gale-force winds.
+* **Los Angeles,US:** Temperatures remain mild around 15.3°C with high humidity reaching 93% and stable barometric pressure. Coastal fog and reduced visibility present minor navigation hazards for hikers and motorists.
+* **Sydney,AU:** A sharp drop in barometric pressure down to 1010.0 hPa paired with warm temperatures near 20.4°C and high humidity indicates building atmospheric instability. Watch out for sudden convective activity, localized downpours, and elevated heat stress.
+* **Tokyo,JP:** Barometric pressure has risen steadily to 1020.0 hPa while temperatures have cooled to 4.4°C with moderate humidity. Stable high-pressure conditions offer clear, crisp skies, though lingering cold requires adequate layering for outdoor exposure.
+* **Toronto,CA:** Temperatures hover near freezing at 3.2°C alongside high pressure and lowering humidity, creating favorable conditions for frost and localized black ice. Winter recreationists should exercise caution on slick trails and roadways.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-30 16:12:33 UTC
 *Engine: `FALLBACK_ADVISORY`*
 
