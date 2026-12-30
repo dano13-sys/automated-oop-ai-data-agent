@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2026-12-30 16:12:33 UTC
+*Engine: `FALLBACK_ADVISORY`*
+
+* **Toronto,CA:** Automated meteorological commentary is temporarily unavailable due to high upstream API demand.
+* **Los Angeles,US:** Automated meteorological commentary is temporarily unavailable due to high upstream API demand.
+* **London,GB:** Automated meteorological commentary is temporarily unavailable due to high upstream API demand.
+* **Sydney,AU:** Automated meteorological commentary is temporarily unavailable due to high upstream API demand.
+* **Tokyo,JP:** Automated meteorological commentary is temporarily unavailable due to high upstream API demand.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2026-12-30 07:58:04 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
