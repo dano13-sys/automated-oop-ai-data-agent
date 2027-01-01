@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2027-01-01 08:27:13 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** A severe drop in barometric pressure down to 981.0 hPa combined with high humidity indicates the rapid approach of a powerful low-pressure storm system. Outdoor recreationists should prepare for sudden gale-force winds and heavy precipitation.
+* **Los Angeles,US:** Barometric pressure has steadily declined to 1007.0 hPa alongside saturated humidity levels near 96%, signaling persistent heavy moisture and coastal storm conditions. Exercise caution on slick trails and watch for localized urban or backcountry flooding.
+* **Sydney,AU:** Temperatures have experienced sharp diurnal swings reaching up to 32.5°C paired with fluctuating pressures, creating high heat stress and convective instability. Ensure adequate hydration and monitor skies for sudden afternoon thunderstorm development.
+* **Tokyo,JP:** A dramatic pressure plunge to 991.0 hPa followed by a sharp rebound indicates a rapidly deepening frontal passage. Wilderness travelers should anticipate volatile wind shifts and rapid weather deterioration in mountainous sectors.
+* **Toronto,CA:** Sub-zero morning lows alternating with high humidity and stable high pressure will create hazardous black ice conditions on trails and roadways. Proper traction gear is essential for early morning backcountry travel.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2027-01-01 00:43:48 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
