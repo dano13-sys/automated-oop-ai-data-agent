@@ -1,3 +1,14 @@
+### 🌐 5-Day Trajectory Report — 2027-01-02 06:31:00 UTC
+*Engine: `gemini-3.5-flash-lite`*
+
+* **London,GB:** Temperatures have dropped significantly from 11.5°C to 1.2°C alongside falling barometric pressure and high humidity near 94%, creating severe risks of hypothermia and icy surfaces. Travelers should prepare for potential winter storm conditions and freezing moisture.
+* **Los Angeles,US:** Temperatures have cooled moderately from 19.0°C to 11.0°C with pressure falling to 1000.0 hPa and humidity saturating at 96%, indicating incoming coastal rain systems. Outdoor recreationists should monitor for slick trails and reduced visibility.
+* **Sydney,AU:** Conditions show moderate temperature variation between 32.5°C and 24.9°C with stable barometric pressure near 1019.0 hPa and lower humidity, presenting favorable outdoor safety metrics. Standard sun protection and hydration remain the primary recommendations.
+* **Tokyo,JP:** Temperatures shifted from 6.1°C to 9.7°C with fluctuating pressure troughs and dropping humidity down to 39%, indicating dry, stable air following earlier frontal passages. Wilderness visitors should remain cautious of sudden wind shifts in mountain zones.
+* **Toronto,CA:** Temperatures hover near freezing with readings moving from 3.3°C down to 0.3°C under steady high pressure and high humidity reaching 91%. These conditions promote black ice formation and frostbite hazards for anyone exposed outdoors.
+
+---
+
 ### 🌐 5-Day Trajectory Report — 2027-01-01 23:45:20 UTC
 *Engine: `gemini-3.5-flash-lite`*
 
